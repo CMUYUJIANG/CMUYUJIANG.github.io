@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu Jiang (蒋宇) - Personal Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .lang-switch {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            font-weight: bold;
+            color: #667eea;
+            transition: transform 0.2s;
+        }
+
+        .lang-switch:hover {
+            transform: scale(1.05);
+        }
+
+        .content-section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .content-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content-section p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: #f0f4ff;
+            padding: 15px;
+            border-left: 4px solid #667eea;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .lang-cn {
+            display: none;
+        }
+
+        body.chinese .lang-en {
+            display: none;
+        }
+
+        body.chinese .lang-cn {
+            display: block;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="lang-switch" onclick="toggleLanguage()">
+        <span class="lang-en">中文</span>
+        <span class="lang-cn">English</span>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="lang-en">Yu Jiang</h1>
+            <h1 class="lang-cn">蒋宇</h1>
+            <p class="subtitle lang-en">PhD Student in Quantitative Economics</p>
+            <p class="subtitle lang-cn">数量经济学博士研究生</p>
+        </header>
+
+        <div class="content-section">
+            <h2 class="lang-en">About Me</h2>
+            <h2 class="lang-cn">个人简介</h2>
+            
+            <div class="lang-en">
+                <p>Hello! I am Yu Jiang, currently a PhD student in Quantitative Economics at the Faculty of Economics, Chiang Mai University, Thailand. I am affiliated with the Center of Excellence in Econometrics, where I focus on advanced econometric methods and their applications.</p>
+                
+                <div class="highlight">
+                    <p><strong>Research Interests:</strong> Machine Learning in Economics, Forecasting Methods, Applied Econometrics</p>
+                </div>
+            </div>
+
+            <div class="lang-cn">
+                <p>你好！我是蒋宇，目前在泰国清迈大学经济学院攻读数量经济学博士学位。我隶属于计量经济学卓越中心，专注于先进的计量经济学方法及其应用研究。</p>
+                
+                <div class="highlight">
+                    <p><strong>研究兴趣：</strong>经济学中的机器学习、预测方法、应用计量经济学</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2 class="lang-en">Academic Background</h2>
+            <h2 class="lang-cn">学术背景</h2>
+            
+            <div class="lang-en">
+                <p><strong>Current Position:</strong></p>
+                <ul>
+                    <li>PhD Student in Quantitative Economics</li>
+                    <li>Faculty of Economics, Chiang Mai University</li>
+                    <li>Center of Excellence in Econometrics</li>
+                    <li>Location: Chiang Mai, Thailand</li>
+                </ul>
+            </div>
+
+            <div class="lang-cn">
+                <p><strong>当前职位：</strong></p>
+                <ul>
+                    <li>数量经济学博士研究生</li>
+                    <li>清迈大学经济学院</li>
+                    <li>计量经济学卓越中心</li>
+                    <li>所在地：泰国清迈</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2 class="lang-en">Teaching Experience</h2>
+            <h2 class="lang-cn">教学经验</h2>
+            
+            <div class="lang-en">
+                <p>I have over <strong>three years of teaching experience in Singapore Mathematics</strong>, where I helped students develop strong mathematical foundations and problem-solving skills. My teaching experience encompasses various levels and topics in mathematics education.</p>
+                
+                <p>This experience has strengthened my ability to communicate complex quantitative concepts clearly and effectively, which complements my research in quantitative economics.</p>
+            </div>
+
+            <div class="lang-cn">
+                <p>我拥有<strong>超过三年的新加坡数学授课经验</strong>，帮助学生建立扎实的数学基础和问题解决能力。我的教学经验涵盖数学教育的各个层次和主题。</p>
+                
+                <p>这段教学经历增强了我清晰有效地传达复杂定量概念的能力，与我在数量经济学领域的研究相得益彰。</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2 class="lang-en">Contact</h2>
+            <h2 class="lang-cn">联系方式</h2>
+            
+            <div class="lang-en">
+                <p>Feel free to reach out if you're interested in collaboration or have questions about my research.</p>
+                <p><em>Contact information will be added soon.</em></p>
+            </div>
+
+            <div class="lang-cn">
+                <p>如果您对合作感兴趣或对我的研究有任何疑问，欢迎与我联系。</p>
+                <p><em>联系方式即将添加。</em></p>
+            </div>
+        </div>
+
+        <footer>
+            <p class="lang-en">&copy; 2026 Yu Jiang. All rights reserved.</p>
+            <p class="lang-cn">&copy; 2026 蒋宇. 保留所有权利。</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            document.body.classList.toggle('chinese');
+            localStorage.setItem('language', document.body.classList.contains('chinese') ? 'cn' : 'en');
+        }
+
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('language');
+            if (savedLang === 'cn') {
+                document.body.classList.add('chinese');
+            }
+        });
+    </script>
+</body>
+</html>
