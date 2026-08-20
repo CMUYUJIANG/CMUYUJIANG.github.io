@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yu Jiang｜数学教学资料站</title>
+  <title>Yu Jiang｜教学资料站 / Teaching Resources</title>
   <style>
     :root { --ink:#152a3b; --muted:#627484; --paper:#fffefa; --blue:#146b9b; --pale:#eaf4f8; --line:#d9e3e8; --gold:#d79834; }
     * { box-sizing:border-box; }
@@ -43,44 +43,47 @@
 </head>
 <body>
 <div class="shell">
-  <header><h1>Yu Jiang 教学资料站</h1><p>MATHEMATICS LEARNING RESOURCES · 课程资料 · 练习 · 课件</p></header>
+  <header><h1>Yu Jiang 教学资料站 / Teaching Resources</h1><p>MATHEMATICS LEARNING RESOURCES · 课程资料 / COURSE MATERIALS · 练习 / PRACTICE · 课件 / SLIDES</p></header>
   <div class="layout">
     <aside>
-      <div class="brand">Navigation</div>
+      <div class="brand">导航 / Navigation</div>
       <nav id="nav">
-        <a href="#home" class="active">首页</a><a href="#about">关于教师</a>
-        <div class="group">Courses</div>
+        <a href="#home" class="active">首页 / Home</a><a href="#about">关于教师 / About</a>
+        <div class="group">课程 / Courses</div>
         <a href="#a-level">A Level（英制）</a><a href="#amc8">AMC 8</a><a href="#amc10">AMC 10</a><a href="#amc12">AMC 12</a>
         <a href="#ap">AP 微积分（美制）</a><a href="#new-discovery">New Discovery Math</a><a href="#primary">Primary（新加坡）</a><a href="#sat">SAT 资料</a><a href="#us-high">Algebra &amp; Geometry</a>
       </nav>
     </aside>
     <main>
       <section id="home" class="page active">
-        <h2>欢迎</h2>
-        <p class="lead">这里按课程和学习阶段整理讲义、课堂课件、练习、答案与补充材料。请选择左侧课程进入对应资料页。</p>
-        <div class="notice">目前为网站框架预览。资料上传后，每份 PDF、PPT 或 Word 文件都会在相应单元中显示下载链接。</div>
+        <h2>欢迎 / Welcome</h2>
+        <p class="lead">这里按课程和学习阶段整理讲义、课堂课件、练习、答案与补充材料。请选择左侧课程进入对应资料页。<br>Course notes, slides, practice, answers and supplementary materials are organised by course and level. Select a course from the left menu.</p>
+        <div class="notice">资料上传后，每份 PDF、PPT 或 Word 文件都会在相应课程中显示下载链接。<br>Once uploaded, each PDF, PPT or Word file will appear as a downloadable link in its course section.</div>
         <div class="grid" id="course-cards"></div>
       </section>
-      <section id="about" class="page"><div class="crumb">首页 / 关于教师</div><h2>关于教师</h2><p class="lead"><strong>Yu Jiang</strong>｜数学与经济学教师</p><p>本网站用于整理课程教学资料，方便学生课前预习、课后复习和下载练习。</p><div class="notice">这里可在正式上线前补充个人简介、任教课程、学校/机构信息及联系方式。</div></section>
+      <section id="about" class="page"><div class="crumb">首页 / Home · 关于教师 / About</div><h2>关于教师 / About</h2><p class="lead"><strong>Yu Jiang</strong>｜数学与经济学教师 / Mathematics &amp; Economics Teacher</p><p>本网站用于整理课程教学资料，方便学生课前预习、课后复习和下载练习。<br>This website organises course materials for preview, review and practice.</p><div class="notice">这里可补充个人简介、任教课程、学校/机构信息及联系方式。<br>Add your biography, teaching subjects, institution and contact details here.</div></section>
       <section id="a-level" class="page course"></section><section id="amc8" class="page course"></section><section id="amc10" class="page course"></section><section id="amc12" class="page course"></section><section id="ap" class="page course"></section><section id="new-discovery" class="page course"></section><section id="primary" class="page course"></section><section id="sat" class="page course"></section><section id="us-high" class="page course"></section>
     </main>
   </div>
-  <footer>© Yu Jiang · 教学资料仅供本课程学生学习使用，请勿未经许可转载或传播。</footer>
+  <footer>© Yu Jiang · 教学资料仅供本课程学生学习使用，请勿未经许可转载或传播。 / Materials are for enrolled students' learning only. Please do not redistribute without permission.</footer>
 </div>
 <script>
 const courses = {
-  'a-level': { name:'A Level（英制）', intro:'A Level 数学相关课程资料，按课程与单元整理。', items:[['Mathematics','Pure Mathematics · Statistics · Mechanics'],['Further Mathematics','Further Pure · Further Statistics · Further Mechanics'],['真题与模拟练习','按考试局、年份和单元整理']] },
-  amc8: { name:'AMC 8', intro:'面向 AMC 8 数学竞赛的基础训练与真题练习。', items:[['知识点讲义','Arithmetic · Geometry · Counting · Algebra'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
-  amc10: { name:'AMC 10', intro:'面向 AMC 10 数学竞赛的系统训练资料。', items:[['知识点讲义','Algebra · Geometry · Number Theory · Counting'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
-  amc12: { name:'AMC 12', intro:'面向 AMC 12 数学竞赛的系统训练资料。', items:[['知识点讲义','Algebra · Geometry · Number Theory · Counting'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
-  ap: { name:'AP 微积分（美制）', intro:'课程资料按 AP Calculus AB 与 BC 分开整理。', items:[['AP Calculus AB','Limits · Differentiation · Applications · Integration'],['AP Calculus BC','AB Review · Parametric/Polar/Vector · Series'],['考试练习','Multiple Choice · FRQ · 模拟考试']] },
-  'new-discovery': { name:'New Discovery Math Workbook（新加坡）', intro:'按年级和教材单元整理配套资料。', items:[['Grade 1–3','讲义、课堂练习与答案'],['Grade 4–6','讲义、课堂练习与答案'],['答案与补充材料','按年级归档']] },
-  primary: { name:'Primary（新加坡）', intro:'新加坡小学数学资料，按年级整理。', items:[['Primary 1–2','年级与主题资料'],['Primary 3–4','年级与主题资料'],['Primary 5–6','年级与主题资料'],['Model Drawing 与解题训练','专题讲义与课堂示例']] },
-  sat: { name:'SAT 资料', intro:'SAT 数学资料与考试练习。', items:[['SAT Math','Algebra · Advanced Math · Data Analysis · Geometry'],['Digital SAT 模拟练习','按测试日期或套题整理'],['备考策略与错题整理','复习计划、时间管理与模板']] },
-  'us-high': { name:'美国高中：Algebra & Geometry', intro:'美国高中数学资料，按课程分别整理。', items:[['Algebra 1','Linear Equations · Functions · Systems · Quadratics'],['Geometry','Congruence · Similarity · Triangles · Circles'],['Algebra 2','Functions · Logarithms · Sequences · Statistics'],['单元测验与复习资料','按课程、单元与学期整理']] }
+  'a-level': { folder:'a_level', name:'A Level（英制）', intro:'A Level 数学相关课程资料，按课程与单元整理。', items:[['Mathematics','Pure Mathematics · Statistics · Mechanics'],['Further Mathematics','Further Pure · Further Statistics · Further Mechanics'],['真题与模拟练习','按考试局、年份和单元整理']] },
+  amc8: { folder:'amc8', name:'AMC 8', intro:'面向 AMC 8 数学竞赛的基础训练与真题练习。', items:[['知识点讲义','Arithmetic · Geometry · Counting · Algebra'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
+  amc10: { folder:'amc10', name:'AMC 10', intro:'面向 AMC 10 数学竞赛的系统训练资料。', items:[['知识点讲义','Algebra · Geometry · Number Theory · Counting'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
+  amc12: { folder:'amc12', name:'AMC 12', intro:'面向 AMC 12 数学竞赛的系统训练资料。', items:[['知识点讲义','Algebra · Geometry · Number Theory · Counting'],['分类练习','按专题、难度与课堂进度'],['历年真题与答案','按年份整理试题与解析']] },
+  ap: { folder:'ap_calculus', name:'AP 微积分（美制）', intro:'课程资料按 AP Calculus AB 与 BC 分开整理。', items:[['AP Calculus AB','Limits · Differentiation · Applications · Integration'],['AP Calculus BC','AB Review · Parametric/Polar/Vector · Series'],['考试练习','Multiple Choice · FRQ · 模拟考试']] },
+  'new-discovery': { folder:'new_discovery_math', name:'New Discovery Math Workbook（新加坡）', intro:'按年级和教材单元整理配套资料。', items:[['Grade 1–3','讲义、课堂练习与答案'],['Grade 4–6','讲义、课堂练习与答案'],['答案与补充材料','按年级归档']] },
+  primary: { folder:'primary_sg', name:'Primary（新加坡）', intro:'新加坡小学数学资料，按年级整理。', items:[['Primary 1–2','年级与主题资料'],['Primary 3–4','年级与主题资料'],['Primary 5–6','年级与主题资料'],['Model Drawing 与解题训练','专题讲义与课堂示例']] },
+  sat: { folder:'sat', name:'SAT 资料', intro:'SAT 数学资料与考试练习。', items:[['SAT Math','Algebra · Advanced Math · Data Analysis · Geometry'],['Digital SAT 模拟练习','按测试日期或套题整理'],['备考策略与错题整理','复习计划、时间管理与模板']] },
+  'us-high': { folder:'us_high_school', name:'美国高中：Algebra & Geometry', intro:'美国高中数学资料，按课程分别整理。', items:[['Algebra 1','Linear Equations · Functions · Systems · Quadratics'],['Geometry','Congruence · Similarity · Triangles · Circles'],['Algebra 2','Functions · Logarithms · Sequences · Statistics'],['单元测验与复习资料','按课程、单元与学期整理']] }
 };
-function showPage(id) { document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id)); document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+id)); }
-function courseHTML(key,c) { return `<div class="crumb">首页 / ${c.name}</div><h2>${c.name}</h2><p class="lead">${c.intro}</p><div class="grid">${c.items.map((x,i)=>`<article class="card"><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join('')}</div><h3 style="margin-top:36px;font-size:1.1rem">资料下载</h3><table><thead><tr><th>单元 / 资料</th><th>讲义 / 课件</th><th>练习 / 答案</th></tr></thead><tbody><tr><td>资料将陆续上传</td><td class="pending">待上传</td><td class="pending">待上传</td></tr></tbody></table><div class="notice">上传资料后，此处会显示学生可点击的下载链接，例如：<span class="download">Unit 1 Notes（PDF）</span></div>`; }
+function showPage(id) { document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id)); document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+id)); if (courses[id]) loadFiles(id); }
+function courseHTML(key,c) { return `<div class="crumb">首页 / Home · ${c.name}</div><h2>${c.name}</h2><p class="lead">${c.intro}</p><div class="grid">${c.items.map(x=>`<article class="card"><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join('')}</div><h3 style="margin-top:36px;font-size:1.1rem">资料下载 / Downloads</h3><table><thead><tr><th>资料名称 / File</th><th>下载 / Download</th><th>文件类型 / Type</th></tr></thead><tbody id="files-${key}"><tr><td colspan="3" class="pending">正在读取资料…… / Loading materials…</td></tr></tbody></table><div class="notice">将 PDF、PPT、Word 等资料上传到本课程文件夹后，这里会自动显示下载链接。<br>Upload files to this course folder and download links will appear automatically.</div>`; }
+const loaded = new Set();
+function esc(s) { const e=document.createElement('span'); e.textContent=s; return e.innerHTML; }
+async function loadFiles(key) { if (loaded.has(key)) return; const box=document.getElementById('files-'+key); if (!box) return; try { const response=await fetch(`https://api.github.com/repos/CMUYUJIANG/CMUYUJIANG.github.io/contents/teaching-site-preview/materials/${courses[key].folder}`); if (!response.ok) throw new Error(); const files=(await response.json()).filter(f=>f.type==='file' && !f.name.startsWith('.')); box.innerHTML=files.length ? files.map(f=>`<tr><td>${esc(f.name)}</td><td><a class="download" href="${f.download_url}" target="_blank" rel="noopener">下载 / Download</a></td><td>${esc((f.name.split('.').pop()||'文件').toUpperCase())}</td></tr>`).join('') : '<tr><td colspan="3" class="pending">暂未上传资料 / No materials yet</td></tr>'; loaded.add(key); } catch { box.innerHTML='<tr><td colspan="3" class="pending">暂未上传资料 / No materials yet</td></tr>'; loaded.add(key); } }
 for (const [key,c] of Object.entries(courses)) { document.getElementById(key).innerHTML=courseHTML(key,c); document.getElementById('course-cards').insertAdjacentHTML('beforeend',`<a class="card" href="#${key}"><h3>${c.name}</h3><p>${c.intro}</p></a>`); }
 function route(){showPage((location.hash||'#home').slice(1));} window.addEventListener('hashchange',route); route();
 </script>
